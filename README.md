@@ -1,16 +1,20 @@
 # Zuma-hackweek
 
-Prototipe game bergaya Zuma berbasis HTML5 Canvas & JavaScript untuk **openSUSE Hack Week**, diuji secara lokal di atas lingkungan Virtual Machine openSUSE.
+A web-based **Zuma**-style game prototype built with HTML5 Canvas and JavaScript for **openSUSE Hack Week**, developed and tested locally on an openSUSE Virtual Machine.
 
-## Fitur Utama
-- **Arena & Lintasan Spiral:** Arena bergaya kuil dengan lintasan spiral 3 putaran yang mengarah ke *skull pit*.
-- **Mekanik Match-3+ & Kombo:** Pencocokan 3 atau lebih bola berwarna sama, *chain reaction*, efek partikel, dan *popup* kombo beruntun.
-- **Kontrol Cannon & Swap:** Menembakkan bola serta menukar warna bola aktif/berikutnya (`Klik Kanan` atau `Spasi`).
-- **Sistem Nyawa & Progresi:** Sistem 3 nyawa, peningkatan *wave*, serta alur *Game Over* dan *Main Lagi*.
+## Implemented Features
+- **Arena & Spiral Track:** Temple-themed arena featuring a 3-loop spiral path leading to the *skull pit*.
+- **Match-3+ & Combo Mechanics:** Matching 3 or more same-colored orbs, particle effects, and combo streak *popups*.
+- **Cannon Controls & Swap:** Firing orbs and swapping between active and next orb colors (*swap*).
+- **Lives System & Progression:** Player lives management, *Game Over* / *Play Again* flow, and web project packaging (`index.html`, `game.js`, `README.md`).
 
-## Cara Menjalankan Secara Lokal
-1. Masuk ke direktori proyek:cd ~/hackweek-zuma/Zuma
-2. Jalankan server HTTP lokal: python3 -u -m http.server 8080 --bind 127.0.0.13. Buka `http://127.0.0.1:8080` di browser.
+## How to Run & Test Locally
+1. Enter the project directory on the openSUSE VM:
+   `cd ~/hackweek-zuma/Zuma`
+2. Start the local HTTP server:
+   `python3 -u -m http.server 8080 --bind 127.0.0.1`
+3. Open `[http://127.0.0.1:8080](http://127.0.0.1:8080)` in your browser to play the prototype.
 
-## Catatan Lingkungan openSUSE
-Dikembangkan dan diuji pada VM openSUSE sebagai eksplorasi prototipe game ringan berbasis web di ekosistem Linux / openSUSE Hack Week.
+## Next Steps During Hack Week
+- Refine *chain reaction* mechanics and *level/wave progression* details.
+- Clean up code documentation and testing workflows on the openSUSE environment.
