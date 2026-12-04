@@ -1,3 +1,2 @@
-# Zuma HackWeek
-
-Prototipe game bergaya Zuma yang dijalankan di VM Linux openSUSE.
+# Zuma-hackweek
+Hello this is my trial working Zuma HTML5 prototype for openSUSE Hack Week.
